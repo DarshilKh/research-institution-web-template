@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRAS – International Research & Academic Society</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TOP UTILITY BAR
+  ============================================================ -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span>Welcome to IRAS | Est. 1962</span>
+        <span class="separator">|</span>
+        <a href="#">Member Portal</a>
+        <span class="separator">|</span>
+        <a href="#">Newsletter</a>
+      </div>
+      <div class="utility-right">
+        <form class="search-form" onsubmit="return false;">
+          <input type="text" placeholder="Search…" id="searchInput" />
+          <button type="submit" aria-label="Search">&#128269;</button>
+        </form>
+        <a href="#" class="btn-utility">Login</a>
+        <a href="#" class="btn-utility btn-register">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN HEADER
+  ============================================================ -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <div class="logo-block">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 80 80" width="76" height="76">
+            <circle cx="40" cy="40" r="38" fill="none" stroke="#c8a951" stroke-width="2.5"/>
+            <circle cx="40" cy="40" r="30" fill="none" stroke="#c8a951" stroke-width="1"/>
+            <polygon points="40,10 47,30 68,30 52,43 58,63 40,51 22,63 28,43 12,30 33,30" fill="#c8a951"/>
+            <circle cx="40" cy="40" r="7" fill="#0d2b5e"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="society-acronym">IRAS</span>
+          <span class="society-name">INTERNATIONAL RESEARCH &amp; ACADEMIC SOCIETY</span>
+          <span class="society-subtitle">Advancing Knowledge · Fostering Global Collaboration · Promoting Scientific Excellence</span>
+        </div>
+      </div>
+      <div class="header-accreditation">
+        <div class="accred-badge">ISO</div>
+        <div class="accred-badge">UN</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN NAVIGATION
+  ============================================================ -->
+  <nav class="main-nav">
+    <div class="container">
+      <ul class="nav-list" id="navList">
+        <li class="active"><a href="#">HOME</a></li>
+        <li>
+          <a href="#">ABOUT</a>
+          <ul class="dropdown">
+            <li><a href="#">Our History</a></li>
+            <li><a href="#">Mission &amp; Vision</a></li>
+            <li><a href="#">Governance</a></li>
+            <li><a href="#">Annual Reports</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">PEOPLE</a>
+          <ul class="dropdown">
+            <li><a href="#">Executive Council</a></li>
+            <li><a href="#">Fellows</a></li>
+            <li><a href="#">Advisory Board</a></li>
+          </ul>
+        </li>
+        <li><a href="#">SPONSORSHIP</a></li>
+        <li>
+          <a href="#">PUBLICATIONS</a>
+          <ul class="dropdown">
+            <li><a href="#">Journals</a></li>
+            <li><a href="#">Conference Proceedings</a></li>
+            <li><a href="#">Technical Reports</a></li>
+          </ul>
+        </li>
+        <li><a href="#">INSIGHTS</a></li>
+        <li>
+          <a href="#">CONFERENCES</a>
+          <ul class="dropdown">
+            <li><a href="#">Upcoming Events</a></li>
+            <li><a href="#">Past Conferences</a></li>
+            <li><a href="#">Call for Papers</a></li>
+          </ul>
+        </li>
+        <li><a href="#">HACKATHON</a></li>
+        <li>
+          <a href="#">INT'L CENTERS</a>
+          <ul class="dropdown">
+            <li><a href="#">Asia-Pacific</a></li>
+            <li><a href="#">Europe</a></li>
+            <li><a href="#">Americas</a></li>
+            <li><a href="#">Africa &amp; Middle East</a></li>
+          </ul>
+        </li>
+        <li><a href="#">JOIN</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main class="site-main">
+    <div class="container">
+
+      <!-- BANNER SLIDER -->
+      <section class="banner-section">
+        <div class="slider" id="slider">
+
+          <div class="slide active">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">UPCOMING EVENT</span>
+              <h2>IRAS World Congress 2025</h2>
+              <p class="slide-date">15–18 September 2025 · Geneva, Switzerland</p>
+              <p class="slide-sub">Exploring Frontiers in Interdisciplinary Research and Global Scientific Cooperation</p>
+              <a href="#" class="btn-slide">View Details &rarr;</a>
+            </div>
+          </div>
+
+          <div class="slide slide-2">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">CALL FOR PAPERS</span>
+              <h2>Journal of Global Research – Volume 42</h2>
+              <p class="slide-date">Submission Deadline: 30 April 2025</p>
+              <p class="slide-sub">Original research articles, review papers, and short communications are invited</p>
+              <a href="#" class="btn-slide">Submit Paper &rarr;</a>
+            </div>
+          </div>
+
+          <div class="slide slide-3">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">FELLOWSHIP AWARD</span>
+              <h2>IRAS Distinguished Fellow 2025 Nominations Open</h2>
+              <p class="slide-date">Deadline: 28 February 2025</p>
+              <p class="slide-sub">Recognising outstanding contributions to science, technology and academic leadership</p>
+              <a href="#" class="btn-slide">Nominate Now &rarr;</a>
+            </div>
+          </div>
+
+        </div>
+        <button class="slider-arrow left"  id="prevBtn" aria-label="Previous">&#10094;</button>
+        <button class="slider-arrow right" id="nextBtn" aria-label="Next">&#10095;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+      </section>
+
+      <!-- ANNOUNCEMENT TICKER -->
+      <div class="announcement-strip">
+        <span class="ann-label">ANNOUNCEMENTS</span>
+        <div class="ann-scroll-wrap">
+          <div class="ann-scroll" id="annScroll">
+            <span>&#9658; IRAS Annual Awards 2025 – Nominations Close 28 Feb &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+            <span>&#9658; New Partnership with UNESCO for Global Research Initiative &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+            <span>&#9658; 2025 Hackathon Theme: "AI for Sustainable Development" – Register Now &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+            <span>&#9658; IRAS Student Chapter Applications Open – Apply Before 15 March &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+            <span>&#9658; Upcoming Webinar: Research Ethics in the Age of AI – 10 March 2025 &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- THREE COLUMN CONTENT GRID -->
+      <section class="content-grid">
+
+        <!-- ── LEFT COLUMN ── -->
+        <aside class="col-left">
+
+          <div class="box-widget">
+            <div class="box-header"><h3>Student Chapter</h3></div>
+            <div class="box-body">
+              <div class="chapter-banner">
+                <svg viewBox="0 0 240 100" width="100%" height="100">
+                  <rect width="240" height="100" fill="#0d2b5e"/>
+                  <text x="20" y="44" fill="#c8a951" font-family="Georgia,serif" font-size="22" font-weight="bold">IRAS</text>
+                  <text x="20" y="63" fill="#9ab4d8" font-family="Arial,sans-serif" font-size="11">Student Chapter</text>
+                  <polygon points="185,16 192,36 213,36 197,47 203,67 185,56 167,67 173,47 157,36 178,36" fill="#c8a951"/>
+                </svg>
+              </div>
+              <p class="widget-desc">The IRAS Student Chapter provides undergraduate and postgraduate students with access to research networks, mentorship programmes, and exclusive academic resources.</p>
+              <ul class="widget-list">
+                <li><a href="#">&#9658; Chapter Benefits &amp; Resources</a></li>
+                <li><a href="#">&#9658; Start a Chapter at Your University</a></li>
+                <li><a href="#">&#9658; Student Research Grants</a></li>
+                <li><a href="#">&#9658; Mentorship Programme</a></li>
+                <li><a href="#">&#9658; Annual Student Symposium</a></li>
+              </ul>
+              <a href="#" class="btn-widget">Apply for Membership</a>
+            </div>
+          </div>
+
+          <div class="box-widget">
+            <div class="box-header"><h3>Quick Links</h3></div>
+            <div class="box-body">
+              <ul class="widget-list">
+                <li><a href="#">&#9658; Member Directory</a></li>
+                <li><a href="#">&#9658; Research Database</a></li>
+                <li><a href="#">&#9658; Ethics Guidelines</a></li>
+                <li><a href="#">&#9658; Grants &amp; Funding</a></li>
+                <li><a href="#">&#9658; Career Centre</a></li>
+                <li><a href="#">&#9658; Open Access Repository</a></li>
+              </ul>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- ── CENTER COLUMN ── -->
+        <section class="col-center">
+          <div class="box-widget">
+            <div class="box-header tabs-header">
+              <h3>Latest News &amp; Updates</h3>
+              <div class="tab-links">
+                <a href="#" class="tab active" data-tab="news">News</a>
+                <a href="#" class="tab" data-tab="events">Events</a>
+                <a href="#" class="tab" data-tab="research">Research</a>
+              </div>
+            </div>
+            <div class="box-body">
+
+              <div class="tab-content active" id="tab-news">
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">12</span><span class="nd-mon">FEB</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">IRAS Signs MOU with National Academy of Sciences to Advance Climate Research</a>
+                    <p>The memorandum establishes a framework for joint research initiatives, data sharing, and collaborative development of climate policy recommendations.</p>
+                    <span class="news-cat">Partnerships</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">08</span><span class="nd-mon">FEB</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">Dr. Amara Singh Appointed as New Director-General of IRAS International Secretariat</a>
+                    <p>Dr. Singh brings over 25 years of experience in international science policy, previously serving as Deputy Secretary at the Global Science Forum.</p>
+                    <span class="news-cat">Governance</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">01</span><span class="nd-mon">FEB</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">2025 IRAS Research Excellence Awards – Shortlist Announced Across Seven Categories</a>
+                    <p>The shortlist reflects the highest calibre of global research output, with nominations received from 58 countries across all disciplines.</p>
+                    <span class="news-cat">Awards</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">24</span><span class="nd-mon">JAN</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">Open Call: IRAS Special Issue on Artificial Intelligence in Medical Diagnostics</a>
+                    <p>Submissions invited for a special issue of the Journal of Biomedical Research &amp; Innovation, guest-edited by Prof. L. Chen (MIT).</p>
+                    <span class="news-cat">Publications</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="tab-content" id="tab-events">
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">15</span><span class="nd-mon">SEP</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">IRAS World Congress 2025 – Geneva, Switzerland</a>
+                    <p>Four-day international congress featuring keynotes, symposia, poster sessions, and gala awards ceremony.</p>
+                    <span class="news-cat">Congress</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">22</span><span class="nd-mon">MAR</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">Asia-Pacific Regional Symposium on Sustainable Technology – Singapore</a>
+                    <p>Hosted by the IRAS Asia-Pacific Center. Early-bird registration closes 1 March 2025.</p>
+                    <span class="news-cat">Symposium</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">10</span><span class="nd-mon">MAR</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">Webinar: Research Ethics in the Age of Artificial Intelligence</a>
+                    <p>Free online event open to all IRAS members and registered guests. CPD credits available.</p>
+                    <span class="news-cat">Webinar</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="tab-content" id="tab-research">
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">10</span><span class="nd-mon">FEB</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">Breakthrough Study on Quantum Error Correction Published in IRAS Flagship Journal</a>
+                    <p>An international team demonstrated a novel technique reducing quantum decoherence by up to 94% in controlled environments.</p>
+                    <span class="news-cat">Research</span>
+                  </div>
+                </article>
+                <hr class="news-divider" />
+                <article class="news-item">
+                  <div class="news-date-badge"><span class="nd-day">03</span><span class="nd-mon">FEB</span></div>
+                  <div class="news-body">
+                    <a href="#" class="news-title">IRAS Research Grant Recipients 2025 Announced – 47 Projects Funded Globally</a>
+                    <p>A record 1,200 applications from 71 countries, spanning life sciences, engineering, and the social sciences.</p>
+                    <span class="news-cat">Grants</span>
+                  </div>
+                </article>
+              </div>
+
+              <a href="#" class="btn-more-news">View All News &rarr;</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── RIGHT COLUMN ── -->
+        <aside class="col-right">
+
+          <div class="box-widget">
+            <div class="box-header"><h3>Distinguished Fellows</h3></div>
+            <div class="box-body">
+              <div class="fellow-card">
+                <div class="fellow-avatar">EH</div>
+                <div class="fellow-info">
+                  <strong>Prof. Elena M. Hartmann</strong>
+                  <span>FIRAS 2024 – Biophysics</span>
+                  <span class="fellow-inst">Max Planck Institute, Germany</span>
+                </div>
+              </div>
+              <div class="fellow-card">
+                <div class="fellow-avatar">RV</div>
+                <div class="fellow-info">
+                  <strong>Prof. Raj K. Venkataraman</strong>
+                  <span>FIRAS 2024 – Computational Sci.</span>
+                  <span class="fellow-inst">Indian Institute of Science</span>
+                </div>
+              </div>
+              <div class="fellow-card">
+                <div class="fellow-avatar">YT</div>
+                <div class="fellow-info">
+                  <strong>Dr. Yuki Tanaka-Obi</strong>
+                  <span>FIRAS 2023 – Environmental Sci.</span>
+                  <span class="fellow-inst">University of Tokyo, Japan</span>
+                </div>
+              </div>
+              <a href="#" class="btn-widget">View All Fellows</a>
+            </div>
+          </div>
+
+          <div class="box-widget">
+            <div class="box-header"><h3>Featured Publication</h3></div>
+            <div class="box-body">
+              <div class="pub-cover">
+                <div class="pub-cover-title">JOURNAL OF<br/>GLOBAL RESEARCH</div>
+                <div class="pub-cover-vol">Vol. 41 · Issue 4 · 2025</div>
+                <svg viewBox="0 0 60 34" width="60" height="34">
+                  <rect x="4" y="4" width="52" height="26" fill="none" stroke="#c8a951" stroke-width="1"/>
+                  <line x1="4" y1="13" x2="56" y2="13" stroke="#c8a951" stroke-width="0.5"/>
+                  <line x1="4" y1="22" x2="56" y2="22" stroke="#c8a951" stroke-width="0.5"/>
+                </svg>
+              </div>
+              <p class="pub-meta"><strong>Volume 41, Issue 4 · January 2025</strong></p>
+              <p class="pub-desc">Special Issue: Interdisciplinary Approaches to Climate Adaptation Strategies</p>
+              <a href="#" class="btn-widget">Access Journal</a>
+            </div>
+          </div>
+
+          <div class="box-widget">
+            <div class="box-header"><h3>Society Statistics</h3></div>
+            <div class="box-body">
+              <div class="stats-grid">
+                <div class="stat-item"><span class="stat-num">48,000+</span><span class="stat-lbl">Members</span></div>
+                <div class="stat-item"><span class="stat-num">132</span><span class="stat-lbl">Countries</span></div>
+                <div class="stat-item"><span class="stat-num">24</span><span class="stat-lbl">Journals</span></div>
+                <div class="stat-item"><span class="stat-num">63</span><span class="stat-lbl">Years Active</span></div>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+      </section><!-- end .content-grid -->
+
+      <!-- SPONSORS BAR -->
+      <section class="sponsors-bar">
+        <div class="sponsors-label">INSTITUTIONAL PARTNERS &amp; SPONSORS</div>
+        <div class="sponsors-logos">
+          <div class="sponsor-item">UNESCO</div>
+          <div class="sponsor-item">NSF</div>
+          <div class="sponsor-item">WHO</div>
+          <div class="sponsor-item">EU H2020</div>
+          <div class="sponsor-item">MIT</div>
+          <div class="sponsor-item">Oxford</div>
+        </div>
+      </section>
+
+    </div><!-- end .container -->
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <h4>International Research &amp; Academic Society</h4>
+        <p>IRAS Secretariat<br />14 Academia Boulevard, Suite 300<br />Geneva 1202, Switzerland</p>
+        <p>Tel: +41 22 917 0000<br />Fax: +41 22 917 0001<br />Email: <a href="mailto:secretariat@iras.org">secretariat@iras.org</a></p>
+        <p class="footer-issn">ISSN: 0000-0000 (Print) &nbsp;|&nbsp; 0000-0001 (Online)</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">About IRAS</a></li>
+          <li><a href="#">Membership Information</a></li>
+          <li><a href="#">Publications &amp; Journals</a></li>
+          <li><a href="#">Conferences &amp; Events</a></li>
+          <li><a href="#">Grants &amp; Funding</a></li>
+          <li><a href="#">Student Chapters</a></li>
+          <li><a href="#">International Centers</a></li>
+          <li><a href="#">Career Centre</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Open Access Repository</a></li>
+          <li><a href="#">Ethics Guidelines</a></li>
+          <li><a href="#">Author Guidelines</a></li>
+          <li><a href="#">Peer Review Policy</a></li>
+          <li><a href="#">Data &amp; Reproducibility</a></li>
+          <li><a href="#">Press &amp; Media</a></li>
+          <li><a href="#">Annual Reports</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect with IRAS</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">Twitter/X</a>
+          <a href="#" class="social-btn">ResearchGate</a>
+          <a href="#" class="social-btn">YouTube</a>
+        </div>
+        <h4 class="newsletter-heading">Newsletter</h4>
+        <form class="footer-subscribe" onsubmit="return false;">
+          <input type="email" placeholder="Your institutional email…" />
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="footer-note">Published six times yearly. Unsubscribe at any time.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2025 International Research &amp; Academic Society (IRAS). All rights reserved.</span>
+        <span class="footer-links">
+          <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+          <a href="#">Terms of Use</a> &nbsp;|&nbsp;
+          <a href="#">Accessibility</a> &nbsp;|&nbsp;
+          <a href="#">Cookie Policy</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
